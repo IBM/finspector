@@ -8,6 +8,6 @@ sentencepiece
 parrot
 spacy
 scikit-learn
-jupyterlab==4.6.6
+jupyterlab==4.6.7
 ipywidgets
 jupyter_contrib_nbextensions
